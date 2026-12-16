@@ -1,4 +1,5 @@
 (ns matcher-combinators.core
+  (:refer-clojure :exclude [regex?])
   (:require [clojure.math.combinatorics :as combo]
             [clojure.pprint]
             [clojure.string :as string]
